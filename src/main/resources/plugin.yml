@@ -1,0 +1,63 @@
+name: powerboundSMP
+prefix: "Powerbound SMP V1.14"
+description: "Powerbound SMP V1.14 - player powers for your SMP"
+version: '1.14'
+api-version: '26.2'
+main: beta.teneitri.powerboundaddon.PowerboundMain
+commands:
+  powercategory:
+    description: Show your power category and its passive.
+    usage: /powercategory [player]
+    aliases: [pcat]
+  randomize:
+    description: Shuffle character tags randomly!
+    aliases: [powerchoose]
+  joinmatch:
+    description: Join the active match registry.
+  necromancer:
+    description: Summon a mob that never attacks you (costs XP levels, 30 minute cooldown).
+    usage: /necromancer <mob>
+    aliases: [necro]
+  powergive:
+    description: Give a Reroll item or Mysterious Drink (operators only).
+    usage: /powergive <reroll|drink> [player] [amount]
+  powers:
+    description: See which powers players have (operators only).
+    usage: /powers [player|offline]
+    aliases: [powerlist]
+  resetcooldown:
+    description: Reset a player's cooldowns - one power or all of them (operators only).
+    usage: /resetcooldown [player] [all|<power>|crucify|cleanse]
+    aliases: [powercd]
+  powerset:
+    description: Set or remove a player's power (operators only).
+    usage: /powerset <player> <power|none>
+    aliases: [setpower]
+  powerreload:
+    description: Reload the PowerboundSMP config.yml (operators only).
+    usage: /powerreload
+  powershard:
+    description: How Power Shards work. Operators can also hand them out.
+    usage: /powershard [info|give [player] [amount]]
+    aliases: [powershards]
+  powerupgrade:
+    description: Spend Power Shards to shorten your power's cooldown.
+    usage: /powerupgrade [buy]
+  powerpick:
+    description: Choose one of the powers a Power Pick offered you.
+    usage: /powerpick <number>
+  powerinfo:
+    description: What a power is, how rare it is, and any bonuses on it.
+    usage: /powerinfo [power]
+  powerlog:
+    description: Recent power changes (operators only).
+    usage: /powerlog [player] [lines]
+  streak:
+    description: See a player's killstreak.
+    usage: /streak [player]
+  dragonegg:
+    description: Who carries the Dragon Egg and what it gives.
+    usage: /dragonegg
+  voidreaver:
+    description: Give the Voidreaver scythe or reset its one-time craft (operators only).
+    usage: /voidreaver <give [player]|resetcraft>

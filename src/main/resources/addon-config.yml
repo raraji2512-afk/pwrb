@@ -1,0 +1,54 @@
+# V1.14 settings (reworked powers, categories, vampire rules). Run /powerreload to reload.
+#
+# Power names are the scoreboard tags the plugin uses (e.g. "fade out", "lock pot").
+
+overrides:                          # applied to the MAIN plugin's config in memory (re-applied after /powerreload)
+  wardens-echo-cooldown-seconds: 25
+  poseidon-rain-cooldown-seconds: 60
+  poseidon-rain-max-seconds: 120    # rain started by Poseidon's F lasts at most this long
+
+vampire:
+  night-damage-multiplier: 2.0      # melee damage multiplier at night (Nether/End and thunderstorms count as night)
+  day-damage-multiplier: 1.0
+  max-hearts: 25
+  bite-cooldown-seconds: 1800
+  # The main plugin's own daylight burning stays active (it lives in the Voidreaver layer).
+
+categories:
+  enabled: true
+  undead:    [vampire, wolf, wardens_echo, necromancer, shadow, "fade out", return_by_death]
+  peaceful:  [cheesecake, parrot, chiwawa, light, guardian_angel, priest, lifeline]
+  arcane:    [witch, dreamer, telepathy, time, void, brewery, "lock pot", "beautiful stranger", honoured]
+  swift:     [dash, archer, teleport, omnipresence, slime, gravity]
+  bruiser:   [tank, ragdoll, ace, miner]
+  elemental: [frost, lighting, phoenix, poseidon]
+  # Mobs that Peaceful players are not targeted by (unless the player hits them first).
+  peaceful-neutral-mobs: [IRON_GOLEM, BEE, POLAR_BEAR, PIGLIN, PIGLIN_BRUTE, ZOMBIFIED_PIGLIN, PANDA, LLAMA, TRADER_LLAMA, DOLPHIN]
+  provoke-seconds: 30               # how long a mob stays hostile after you hit it
+
+powers:
+  dash:      { cooldown-seconds: 8,  speed: 1.4, damage: 4.0 }
+  teleport:  { cooldown-seconds: 12, swap-range: 10, swap-damage: 4.0, blink-distance: 7 }
+  parrot:    { cooldown-seconds: 12, launch: 0.85, radius: 6, blind-seconds: 2, slow-falling-seconds: 6 }
+  slime:     { cooldown-seconds: 8,  bounce: 1.0, radius: 6, slow-seconds: 3 }
+  archer:    { cooldown-seconds: 7,  arrow-speed-multiplier: 1.15, full-draw-bonus-damage: 1.0 }
+  time:      { cooldown-seconds: 30, rewind-seconds: 5 }
+  frost:     { cooldown-seconds: 35, radius: 8, duration-seconds: 3, damage-bonus: 1.2, walker-radius: 2 }
+  gravity:   { cooldown-seconds: 15, radius: 8 }
+  brewery:   { cooldown-seconds: 25, radius: 7, root-seconds: 2.5 }
+  lockpot:   { cooldown-seconds: 20, range: 15, lock-seconds: 6, damage-bonus: 1.15 }
+  dreamer:   { cooldown-seconds: 30, radius: 8, seconds: 5 }
+  light:     { cooldown-seconds: 20, radius: 8 }
+  telepathy: { cooldown-seconds: 600, skip-teammates: true }
+  beautifulstranger: { cooldown-seconds: 30, radius: 8 }
+  ragdoll:   { cooldown-seconds: 20, radius: 6, base-damage: 4.0, damage-per-charge: 2.0 }
+  tank:      { cooldown-seconds: 20, radius: 6, damage: 6.0 }
+  chiwawa:   { cooldown-seconds: 12, bite-damage: 4.0 }
+  ace:       { cooldown-seconds: 45, radius: 5, damage: 20.0, self-damage: 6.0 }
+  witch:     { cooldown-seconds: 25, radius: 10 }
+  lightning: { cooldown-seconds: 45, radius: 25, strikes: 5, damage-per-strike: 3.0, hit-mobs: false }
+  shadow:    { cooldown-seconds: 30, backstab-damage: 4.0 }
+  fadeout:   { cooldown-seconds: 45, invulnerable-seconds: 2.5, phantom-strike-damage: 3.0 }
+  miner:     { cooldown-seconds: 40, pulse-radius: 12, smelt-chance: 0.5, bonus-drop-chance: 0.25 }
+  void:      { cooldown-seconds: 25, radius: 6 }
+  poseidon:  { rain-damage-multiplier: 1.1 }
